@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Jimmy Back's programming blog — systems, web, algorithms, and student life." data-ko-content="Jimmy Back의 개발 블로그 — 시스템, 웹, 알고리즘, 대학 생활">
-  <title data-ko="블로그 — Jimmy Back">Blog — Jimmy Back</title>
+  <meta name="description" content="Jimmy Back's programming blog — systems, web, algorithms, and student life." data-ko-content="백준현의 개발 블로그 — 시스템, 웹, 알고리즘, 대학 생활">
+  <title data-ko="블로그 — 백준현">Blog — Jimmy Back</title>
   <script>
     (function () {
       try {
@@ -25,16 +25,18 @@
       theme: {
         extend: {
           fontFamily: {
-            display: ['Geist', 'sans-serif'],
-            sans:    ['Geist', 'sans-serif'],
-            mono:    ['"Geist Mono"', 'monospace'],
+            display: ['Geist', '"Pretendard Variable"', 'sans-serif'],
+            sans:    ['Geist', '"Pretendard Variable"', 'sans-serif'],
+            mono:    ['"Geist Mono"', '"Pretendard Variable"', 'monospace'],
           }
         }
       }
     }
   </script>
 
-  <link rel="stylesheet" href="../style.css?v=20260912-language">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+  <link rel="stylesheet" href="../style.css?v=20261228-pretendard2">
 </head>
 <body class="font-sans bg-[#FAFAF5] text-[#111111] antialiased">
 
@@ -42,7 +44,7 @@
   <nav id="navbar" class="fixed w-full top-0 z-50 scrolled">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
       <div class="flex items-center justify-between h-16">
-        <a href="../index.html" class="font-display text-xl text-[#111] hover:text-[#E8541E] transition-colors duration-200">
+        <a href="../index.html" class="font-display text-xl text-[#111] hover:text-[#E8541E] transition-colors duration-200" data-ko="백준현">
           Jimmy Back
         </a>
         <div class="hidden md:flex items-center gap-7">
@@ -104,7 +106,7 @@
           </p>
           <div class="blog-footer">
             <span class="blog-readmore" data-ko="읽는 시간 4분 →">4 min read →</span>
-            <span class="blog-author font-mono">Jimmy Back</span>
+            <span class="blog-author font-mono" data-ko="백준현">Jimmy Back</span>
           </div>
         </a>
 
@@ -131,7 +133,7 @@
   <footer class="py-8 px-6 border-t border-[#E8E2D9]">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#AAA]">
       <a href="../index.html" class="font-mono hover:text-[#E8541E] transition-colors" data-ko="← 포트폴리오로 돌아가기">← Back to Portfolio</a>
-      <p class="font-mono">© <span id="footer-year"></span> Jimmy Back</p>
+      <p class="font-mono">© <span id="footer-year"></span> <span data-ko="백준현">Jimmy Back</span></p>
     </div>
   </footer>
 

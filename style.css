@@ -43,7 +43,7 @@ html {
 }
 
 body {
-  font-family: 'Geist', sans-serif;
+  font-family: 'Geist', 'Pretendard Variable', sans-serif;
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -205,7 +205,7 @@ html[data-theme='dark'] .floating-nav {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: 999px;
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.8rem;
   font-weight: 600;
   margin-bottom: 2rem;
@@ -247,7 +247,7 @@ html[data-theme='dark'] .floating-nav {
 }
 
 .section-number {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 2rem;
   font-weight: 800;
   color: var(--accent-1);
@@ -280,7 +280,7 @@ html[data-theme='dark'] .floating-nav {
 }
 
 .exp-date {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--text-muted);
@@ -297,7 +297,7 @@ html[data-theme='dark'] .floating-nav {
 }
 
 .exp-company {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.9rem;
   color: var(--accent-2);
   margin-bottom: 1rem;
@@ -317,7 +317,7 @@ html[data-theme='dark'] .floating-nav {
 }
 
 .tag {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.75rem;
   font-weight: 600;
   padding: 0.25rem 0.75rem;
@@ -372,7 +372,7 @@ html[data-theme='dark'] .project-card:hover .project-card-inner {
 }
 
 .project-award {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.85rem;
   color: var(--accent-2);
   margin-bottom: 1rem;
@@ -393,7 +393,7 @@ html[data-theme='dark'] .project-card:hover .project-card-inner {
 .project-link-btn {
   display: inline-flex;
   align-items: center;
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.85rem;
   font-weight: 700;
   text-decoration: none;
@@ -429,7 +429,7 @@ html[data-theme='dark'] .project-link-btn:hover {
 }
 
 .skill-head {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -472,7 +472,7 @@ html[data-theme='dark'] .project-link-btn:hover {
   display: inline-block;
   background: var(--text);
   color: var(--bg);
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-weight: 800;
   font-size: 1.25rem;
   padding: 1.25rem 3rem;
@@ -503,7 +503,7 @@ html[data-theme='dark'] .btn-primary:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.85rem;
   color: var(--text-muted);
 }
@@ -573,7 +573,7 @@ html[data-theme='dark'] .home-activity {
 }
 .currently-strip[hidden] { display: none; }
 .activity-label h2, .activity-eyebrow {
-  font-family: 'Geist Mono', monospace;
+  font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal);
   font-size: 0.75rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -634,12 +634,13 @@ html[data-theme='dark'] .home-activity {
 }
 
 /* ---------- Language control and Korean typography ---------- */
-.language-toggle { display: inline-flex; align-items: center; gap: 0.1rem; flex-shrink: 0; color: var(--text-muted); font-family: 'Geist Mono', monospace; font-size: 0.7rem; }
+.language-toggle { display: inline-flex; align-items: center; gap: 0.1rem; flex-shrink: 0; color: var(--text-muted); font-family: 'Geist Mono', 'Pretendard Variable', monospace; word-spacing: var(--mono-word-spacing, normal); font-size: 0.7rem; }
 .language-toggle button { border: 0; background: transparent; color: inherit; font: inherit; min-width: 30px; min-height: 32px; padding: 0.25rem; border-radius: 4px; cursor: pointer; }
 .language-toggle button[aria-pressed='true'] { color: var(--text); font-weight: 700; }
 .language-toggle button:hover { color: var(--accent-1); }
 .language-toggle button:focus-visible { outline: 2px solid var(--accent-1); outline-offset: 2px; }
-html[lang='ko'] body { font-family: 'Geist', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+html[lang='ko'] { --mono-word-spacing: -0.3em; }
+html[lang='ko'] body { font-family: 'Geist', 'Pretendard Variable', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
 html[lang='ko'] .hero-title { font-size: clamp(2.1rem, 6.5vw, 4.5rem); line-height: 1.2; letter-spacing: -0.04em; text-transform: none; }
 html[lang='ko'] .contact-big-text { line-height: 1.2; }
 html[lang='ko'] .section-title { line-height: 1.25; }
